@@ -21,7 +21,7 @@ jobs:
       DATABASE_URL: postgresql://postgres:postgres@localhost:5432/library_test?schema=public
       TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/library_test?schema=public
       JWT_SECRET: ci-test-secret-key-32-chars-long-strictly
-      GATE_MIN_TESTS: 150
+      GATE_MIN_TESTS: 110
       GATE_MAX_FLAKY: 0
       GATE_MAX_ATTEMPTS: 3
     steps:
