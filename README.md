@@ -383,3 +383,12 @@ All backend tests live in `server/tests/` and run against `TEST_DATABASE_URL` (`
 - **TDD Gate Enforcement**: `npm run test:gate` fails if any test is skipped (`it.skip` / `test.skip`) or if total assertions drop below `GATE_MIN_TESTS`.
 - **RBAC Enforcement**: Hiding a nav item in `Layout.jsx` or redirecting in `App.jsx` is UI-only; always enforce permissions with `roleGuard(['Admin'])` or `roleGuard(['Admin', 'Librarian'])` in `server/src/routes/*.routes.js`.
 - **FK Truncation Order**: When resetting tables manually, truncate in dependency order (`membership_payment, fine, txn, software, dealer, staff, member, book`) with `RESTART IDENTITY CASCADE`, as done in `server/tests/helpers/testDb.js`.
+
+---
+
+## Output & Screenshots
+
+### Stacks — Library Management System Dashboard
+React + Tailwind + TanStack Query Books Inventory dashboard backed by PostgreSQL 16 & Express API.
+
+![Stacks — Library Management System Dashboard](screenshots/output.png)
